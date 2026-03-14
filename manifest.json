@@ -1,0 +1,9 @@
+{
+  "id": "tag-explorer",
+  "name": "Tag Explorer",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Tag-based navigation sidebar for Obsidian.",
+  "author": "obsidian-tag-first",
+  "isDesktopOnly": false
+}

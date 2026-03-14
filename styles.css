@@ -1,0 +1,65 @@
+/* ============================================================
+   Tag Explorer Plugin
+   All structural/color/spacing styles come from Obsidian's
+   native .nav-* classes. We only add what those don't cover.
+   ============================================================ */
+
+.tag-explorer-view {
+  overflow-y: auto;
+  height: 100%;
+}
+
+/* Tag label: flex row so icon and text share the same baseline/centre */
+.tag-explorer-tag-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Hash icon inside tag label */
+.tag-explorer-hash-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+.tag-explorer-hash-icon svg {
+  width: 1em;
+  height: 1em;
+}
+
+/* File count badge — no native equivalent */
+.tag-explorer-tag-count {
+  font-size: var(--nav-item-size, 12px);
+  color: var(--text-faint);
+  margin-left: auto;
+  padding-left: 6px;
+  flex-shrink: 0;
+}
+
+/* Separation between Notes and Tags sections */
+.tag-explorer-section-sep {
+  margin-top: 16px;
+}
+
+/* Icon picker suggestion row */
+.tag-explorer-icon-suggestion {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tag-explorer-icon-preview {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+.tag-explorer-icon-preview svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Empty state */
+.tag-explorer-empty {
+  color: var(--text-muted);
+  font-size: var(--nav-item-size, 13px);
+  text-align: center;
+  padding: 20px 12px;
+  line-height: 1.5;
+}
